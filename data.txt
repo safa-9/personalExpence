@@ -1,0 +1,1 @@
+{1: {'title': 'Food', 'amount': 200, 'category': 'Groceries'}, 2: {'title': 'Uber', 'amount': 150, 'category': 'Transport'}, 101: {'title': 'hockey', 'amount': 150.0, 'category': 'things'}, 102: {'title': 'shirt', 'amount': 350.0, 'category': 'clothes'}, -1: {'title': 'food', 'amount': 100.0, 'category': 'groceries'}}
